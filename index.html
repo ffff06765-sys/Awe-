@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14243b"><title>جدول التخدير | جامعة المعارف</title>
+<style>
+:root{--navy:#14243b;--gold:#d8b66a;--cream:#f6f3eb;--ink:#172338;--muted:#758196;--line:#e4e8ef}
+*{box-sizing:border-box}body{margin:0;background:#f2f4f7;color:var(--ink);font-family:Tahoma,Arial,sans-serif}
+header{background:linear-gradient(135deg,#102239,#203b5b);color:white;padding:28px 18px 34px;border-radius:0 0 28px 28px}
+.wrap{max-width:1050px;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:12px}.logo{width:52px;height:52px;border:1px solid #d8b66a88;border-radius:16px;display:grid;place-items:center;color:var(--gold);font-size:27px}.eyebrow{color:#d8c38f;font-size:12px}.brand h1{font-size:23px;margin:4px 0}.year{border:1px solid #ffffff35;padding:8px 12px;border-radius:30px;font-size:12px;color:#f2dfb3}
+.hero{margin-top:24px}.hero h2{font-size:27px;margin:0 0 8px}.hero p{color:#d2dbe6;margin:0;font-size:14px;line-height:1.8}
+main{padding:20px 14px 48px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:white;border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center;box-shadow:0 5px 16px #1022390a}.stat b{display:block;color:var(--navy);font-size:19px}.stat span{font-size:11px;color:var(--muted)}
+.panel{background:white;border:1px solid var(--line);border-radius:20px;margin-top:18px;padding:16px;box-shadow:0 8px 24px #1022390a}.panelhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}.panelhead h3{margin:0;font-size:17px}.tag{font-size:11px;color:#8a6a25;background:#f7f0df;padding:7px 10px;border-radius:20px}
+.days{display:flex;gap:7px;overflow:auto;padding-bottom:5px}.day{border:1px solid var(--line);background:#fff;color:var(--navy);padding:10px 15px;border-radius:12px;white-space:nowrap;font:inherit;font-size:13px;cursor:pointer}.day.active{background:var(--navy);color:white;border-color:var(--navy)}
+.notice{background:#f8f3e7;color:#72551c;border:1px solid #ead9ad;padding:12px;border-radius:12px;font-size:12px;line-height:1.8;margin:14px 0}
+.tablewrap{overflow-x:auto}table{width:100%;border-collapse:separate;border-spacing:0;min-width:780px;font-size:12px}th{background:#203b5b;color:#fff;padding:12px 9px;text-align:center}td{border-bottom:1px solid var(--line);border-left:1px solid var(--line);padding:11px 8px;text-align:center;line-height:1.6}td:first-child{font-weight:bold;background:#f7f8fa}.online{color:#8a6a25;font-weight:bold}
+.subjects{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.subject{border:1px solid var(--line);border-radius:13px;padding:12px;display:flex;gap:9px;align-items:center}.dot{width:9px;height:9px;border-radius:50%;background:var(--gold);flex:none}.subject b{font-size:12px}.subject small{display:block;color:var(--muted);font-size:10px;margin-top:4px}
+footer{text-align:center;color:#8791a1;font-size:11px;padding:20px}
+@media(min-width:700px){header{padding:32px 28px 42px}.hero h2{font-size:32px}.subjects{grid-template-columns:repeat(3,1fr)}main{padding:24px 20px 55px}}
+</style></head>
+<body>
+<header><div class="wrap"><div class="top"><div class="brand"><div class="logo">✚</div><div><div class="eyebrow">جامعة المعارف · كلية التقنيات الصحية والطبية</div><h1>جدول التخدير</h1></div></div><div class="year">2026 – 2027</div></div><div class="hero"><h2>تقنيات التخدير · المرحلة الأولى</h2><p>جدول المحاضرات الأسبوعي<br>كل محاضراتك ومواعيدك في مكان واحد</p></div></div></header>
+<main class="wrap">
+<div class="stats"><div class="stat"><b>6</b><span>مواد دراسية</span></div><div class="stat"><b>5</b><span>أيام دوام</span></div><div class="stat"><b>8:30</b><span>بداية المحاضرات</span></div></div>
+<section class="panel"><div class="panelhead"><h3>الجدول الأسبوعي</h3><span class="tag">عرض المحاضرات</span></div>
+<div class="days"><button class="day active" data-day="Saturday">السبت</button><button class="day" data-day="Sunday">الأحد</button><button class="day" data-day="Monday">الاثنين</button><button class="day" data-day="Tuesday">الثلاثاء</button><button class="day" data-day="Wednesday">الأربعاء</button><button class="day" data-day="Thursday">الخميس</button></div>
+<div class="notice" id="notice">اختر اليوم لعرض تفاصيل المحاضرات. يوم الاثنين عطلة، ومحاضرات الخميس إلكترونية (Online).</div>
+<div class="tablewrap"><table><thead><tr><th>الوقت</th><th>Physics-1</th><th>General Chemistry</th><th>Physiology-1</th><th>Anatomy-1</th><th>Biology</th><th>Medical Terminology-1</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section class="panel"><div class="panelhead"><h3>المواد الدراسية</h3><span class="tag">المرحلة الأولى</span></div><div class="subjects"><div class="subject"><i class="dot"></i><div><b>Physics-1</b><small>الفيزياء</small></div></div><div class="subject"><i class="dot"></i><div><b>General Chemistry</b><small>الكيمياء العامة</small></div></div><div class="subject"><i class="dot"></i><div><b>Physiology-1</b><small>علم وظائف الأعضاء</small></div></div><div class="subject"><i class="dot"></i><div><b>Anatomy-1</b><small>التشريح</small></div></div><div class="subject"><i class="dot"></i><div><b>Biology</b><small>الأحياء</small></div></div><div class="subject"><i class="dot"></i><div><b>Medical Terminology-1</b><small>المصطلحات الطبية</small></div></div></div></section>
+<footer>جدول التخدير · جامعة المعارف</footer></main>
+<script>
+const times=['8:30 – 10:00','10:00 – 11:30','11:30 – 1:00','1:00 – 2:30'];
+const schedule={
+Saturday:[['A1 (M 401)','A2 (M 307)','—','A3 (M 308)','B (B102)','—'],['B1 (M 401)','B2 (M 307)','—','B3 (M308)','—','A (B102)'],['A2 (M 401)','—','B3 (M 306)','—','A3 (M 308)','—'],['B2 (M401)','—','A4 (M 306)','—','B3 (M308)','—']],
+Sunday:[['A3 (M 401)','A4 (M 307)','—','A1 (M 308)','—','B (M318)'],['B3 (M 401)','B1 (M307)','—','B2 (M308)','A (M318)','—'],['A4 (M 401)','—','A1 (M306)','B (M318)','A2 (M308)','—'],['B4 (M401)','—','B1 (M306)','—','B2 (M308)','—']],
+Monday:[],Tuesday:[['A (B101)','—','B4 (M306)','—','B1 (M308)','—'],['B (B101)','—','A4 (M306)','—','A1 (M308)','—'],['—','A (B101)','B2 (M306)','—','—','—'],['—','B (B101)','A2 (M306)','—','—','—']],
+Wednesday:[['—','B4 (M307)','—','B1 (M308)','A4 (M012)','—'],['—','A1 (M307)','—','A2 (M308)','B4 (M012)','—'],['—','B3 (M307)','A (B101)','B4 (M308)','—','—'],['—','A3 (M307)','—','A4 (M308)','—','—']],
+Thursday:[['Human Rights','—','—','—','—','—'],['Computer Applications','—','—','—','—','—'],['Arabic language 1','—','—','—','—','—'],['—','—','—','—','—','—']]
+};
+const labels={Saturday:'السبت',Sunday:'الأحد',Monday:'الاثنين',Tuesday:'الثلاثاء',Wednesday:'الأربعاء',Thursday:'الخميس'};
+function render(day){document.querySelectorAll('.day').forEach(b=>b.classList.toggle('active',b.dataset.day===day));const body=document.getElementById('rows');body.innerHTML='';const note=document.getElementById('notice');if(day==='Monday'){note.textContent='يوم الاثنين عطلة رسمية حسب الجدول المرسل.';body.innerHTML='<tr><td colspan="7" class="online">عطلة · OFF</td></tr>';return}if(day==='Thursday'){note.textContent='محاضرات يوم الخميس إلكترونية (Online).'}else{note.textContent='محاضرات يوم '+labels[day]+'. اختر يوماً آخر من الأعلى لعرض جدوله.'} (schedule[day]||[]).forEach((r,i)=>{const tr=document.createElement('tr');tr.innerHTML='<td>'+times[i]+'</td>'+r.map(v=>'<td class="'+(day==='Thursday'?'online':'')+'">'+v+'</td>').join('');body.appendChild(tr)})}
+document.querySelectorAll('.day').forEach(b=>b.addEventListener('click',()=>render(b.dataset.day)));render('Saturday');
+</script></body></html>
